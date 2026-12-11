@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-11T11:23:25",
+ "updated_at": "2026-12-11T19:04:03",
  "weeks": [
   {
    "week_start": "2026-12-07",
    "week_end": "2026-12-13",
    "source": "https://www.ewha.ac.kr/ewha/life/restaurant.do?mode=view&articleNo=903",
-   "fetched_at": "2026-12-11T11:23:23",
+   "fetched_at": "2026-12-11T19:04:00",
    "days": [
     {
      "date": "2026-12-07",
@@ -150,7 +150,7 @@
    "week_start": "2026-12-14",
    "week_end": "2026-12-20",
    "source": "https://www.ewha.ac.kr/ewha/life/restaurant.do?mode=view&articleNo=903",
-   "fetched_at": "2026-12-11T11:23:25",
+   "fetched_at": "2026-12-11T19:04:03",
    "days": [
     {
      "date": "2026-12-14",
