@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T09:26:11",
+ "updated_at": "2026-12-14T09:50:38",
  "weeks": [
   {
    "week_start": "2026-12-07",
@@ -150,7 +150,7 @@
    "week_start": "2026-12-14",
    "week_end": "2026-12-20",
    "source": "https://www.ewha.ac.kr/ewha/life/restaurant.do?mode=view&articleNo=903",
-   "fetched_at": "2026-12-13T09:26:10",
+   "fetched_at": "2026-12-14T09:50:36",
    "days": [
     {
      "date": "2026-12-14",
@@ -182,7 +182,7 @@
      "lunch": [
       "잡곡밥",
       "바지락순두부찌개",
-      "닭청경채간장조림",
+      "안동식찜닭",
       "맛살미역줄기볶음",
       "양념깻잎절임",
       "깍두기",
